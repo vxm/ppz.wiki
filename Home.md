@@ -1,0 +1,1 @@
+![Initial state](https://github.com/vxm/ppz/blob/master/mepuzz.png)
