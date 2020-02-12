@@ -1,1 +1,1 @@
-![Initial state](https://github.com/vxm/ppz/blob/master/mepuzz.png)
+![Initial state](https://github.com/vxm/ppz/blob/master/mepuzz1.png)
